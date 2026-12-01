@@ -1,0 +1,220 @@
+{
+  "shots": 1024,
+  "seed": 2026,
+  "secrets": [
+    "101",
+    "1011",
+    "110101",
+    "10110101"
+  ],
+  "demo_secret": "1011",
+  "ideal": {
+    "101": {
+      "counts": {
+        "101": 1024
+      },
+      "logical_cnots": 2,
+      "logical_depth": 6
+    },
+    "1011": {
+      "counts": {
+        "1011": 1024
+      },
+      "logical_cnots": 3,
+      "logical_depth": 7
+    },
+    "110101": {
+      "counts": {
+        "110101": 1024
+      },
+      "logical_cnots": 4,
+      "logical_depth": 8
+    },
+    "10110101": {
+      "counts": {
+        "10110101": 1024
+      },
+      "logical_cnots": 5,
+      "logical_depth": 9
+    }
+  },
+  "exhaustive": {
+    "1": {
+      "secrets_tested": 2,
+      "min_success_probability": 1.0
+    },
+    "2": {
+      "secrets_tested": 4,
+      "min_success_probability": 1.0
+    },
+    "3": {
+      "secrets_tested": 8,
+      "min_success_probability": 1.0
+    },
+    "4": {
+      "secrets_tested": 16,
+      "min_success_probability": 1.0
+    },
+    "5": {
+      "secrets_tested": 32,
+      "min_success_probability": 1.0
+    },
+    "6": {
+      "secrets_tested": 64,
+      "min_success_probability": 1.0
+    },
+    "7": {
+      "secrets_tested": 128,
+      "min_success_probability": 1.0
+    },
+    "8": {
+      "secrets_tested": 256,
+      "min_success_probability": 1.0
+    }
+  },
+  "classical": {
+    "secret": "1011",
+    "recovered": "1011",
+    "queries_used": 4,
+    "queries": [
+      {
+        "query_bit": 0,
+        "input": "0001",
+        "f": "1",
+        "counts": {
+          "1": 1024
+        }
+      },
+      {
+        "query_bit": 1,
+        "input": "0010",
+        "f": "1",
+        "counts": {
+          "1": 1024
+        }
+      },
+      {
+        "query_bit": 2,
+        "input": "0100",
+        "f": "0",
+        "counts": {
+          "0": 1024
+        }
+      },
+      {
+        "query_bit": 3,
+        "input": "1000",
+        "f": "1",
+        "counts": {
+          "1": 1024
+        }
+      }
+    ]
+  },
+  "walkthrough": {
+    "after_hadamards": {
+      "0000": 0.25,
+      "0001": 0.25,
+      "0010": 0.25,
+      "0011": 0.25,
+      "0100": 0.25,
+      "0101": 0.25,
+      "0110": 0.25,
+      "0111": 0.25,
+      "1000": 0.25,
+      "1001": 0.25,
+      "1010": 0.25,
+      "1011": 0.25,
+      "1100": 0.25,
+      "1101": 0.25,
+      "1110": 0.25,
+      "1111": 0.25
+    },
+    "after_oracle": {
+      "0000": 0.25,
+      "0001": -0.25,
+      "0010": -0.25,
+      "0011": 0.25,
+      "0100": 0.25,
+      "0101": -0.25,
+      "0110": -0.25,
+      "0111": 0.25,
+      "1000": -0.25,
+      "1001": 0.25,
+      "1010": 0.25,
+      "1011": -0.25,
+      "1100": -0.25,
+      "1101": 0.25,
+      "1110": 0.25,
+      "1111": -0.25
+    },
+    "final_probabilities": {
+      "1011": 1.0
+    }
+  },
+  "noisy_backend": "fake_marrakesh",
+  "noisy": {
+    "101": {
+      "counts": {
+        "100": 3,
+        "000": 1,
+        "001": 7,
+        "111": 3,
+        "101": 1010
+      },
+      "success": 0.986328125,
+      "transpiled_depth": 15,
+      "two_qubit_gates": 2
+    },
+    "1011": {
+      "counts": {
+        "0000": 2,
+        "0001": 2,
+        "1111": 4,
+        "1010": 5,
+        "1001": 5,
+        "0011": 8,
+        "1011": 998
+      },
+      "success": 0.974609375,
+      "transpiled_depth": 16,
+      "two_qubit_gates": 3
+    },
+    "110101": {
+      "counts": {
+        "000001": 4,
+        "110001": 6,
+        "111101": 2,
+        "000101": 4,
+        "110111": 3,
+        "010101": 7,
+        "100101": 11,
+        "110100": 8,
+        "110101": 979
+      },
+      "success": 0.9560546875,
+      "transpiled_depth": 28,
+      "two_qubit_gates": 7
+    },
+    "10110101": {
+      "counts": {
+        "00000001": 4,
+        "00010100": 1,
+        "00010101": 5,
+        "10110111": 1,
+        "00000101": 4,
+        "10111101": 5,
+        "00110101": 11,
+        "11110101": 3,
+        "10100101": 6,
+        "10110100": 6,
+        "10010101": 8,
+        "10110001": 9,
+        "10110101": 961
+      },
+      "success": 0.9384765625,
+      "transpiled_depth": 40,
+      "two_qubit_gates": 11
+    }
+  }
+}

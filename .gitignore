@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+bv_hardware_results.json
+.venv/

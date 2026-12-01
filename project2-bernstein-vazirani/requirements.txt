@@ -1,0 +1,5 @@
+qiskit>=2.6
+qiskit-aer>=0.18
+qiskit-ibm-runtime>=0.52
+matplotlib
+pylatexenc
